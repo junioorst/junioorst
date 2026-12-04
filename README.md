@@ -50,9 +50,9 @@ A modular ETL that pulls weather data from a public API, cleans it with Pandas a
 
 ### [Pulso](https://github.com/nicolaszk/Pulso)
 
-Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge).
+Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge). It tackles the waiting list for surgeries in the SUS (Sistema Único de Saúde, Brazil's public healthcare system).
 
-- Re-prioritizes the SUS surgery queue as new clinical data arrives
+- Re-prioritizes the surgery queue as new clinical data arrives
 - Explains each change in plain language, so the decision stays understandable
 - The regulating physician always has the final say
 
