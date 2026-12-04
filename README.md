@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Júnior Fernando Stahl" src="assets/header-light.svg" width="100%">
-  </picture>
+  <img src="assets/header-light.svg#gh-light-mode-only" alt="Júnior Fernando Stahl" width="100%">
+  <img src="assets/header-dark.svg#gh-dark-mode-only" alt="Júnior Fernando Stahl" width="100%">
 </p>
 
 <p align="center">
