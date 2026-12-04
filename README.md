@@ -1,12 +1,20 @@
-# Júnior Fernando Stahl
+# Júnior Stahl
 
-Software Engineering student at PUCRS, interested in Data Engineering and backend development. Porto Alegre, Brazil.
+Software Engineering student at PUCRS, interested in Data Engineering and backend development.
+📍 Porto Alegre, Brazil
 
 I do R&D at LIS (Laboratório de Inovação em Software, a partnership between PUCRS and HP), working on computer vision pipelines and the backend services around them. Before that I spent almost three years in forensic analysis of identity documents. I'm open to Data Engineering, Software Engineering and Data Analytics roles.
 
 [LinkedIn](https://www.linkedin.com/in/juniorstahl/) · [E-mail](mailto:juniorstahl@gmail.com)
 
 ## Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,c,docker&theme=dark" /><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws,git,linux&theme=dark" />
+</div>
+
+<br>
 
 - **Languages:** Python, Java, C, SQL
 - **Backend:** FastAPI, Spring Boot, REST APIs
@@ -18,7 +26,9 @@ I do R&D at LIS (Laboratório de Inovação em Software, a partnership between P
 
 ## Currently
 
-Studying Data Engineering and building projects in the area.
+- Working as an R&D Software Engineering intern at LIS (PUCRS and HP)
+- Studying Software Engineering at PUCRS, 5th semester
+- Interested in Data Engineering and building projects in the area
 
 ## Projects
 
@@ -47,10 +57,10 @@ Team project, open source
 
 ## Recognition
 
-- 1st place, 9th PUCRS Software Engineering Hackathon (Fin-X challenge)
-- 1st place, DiveIn Challenge 2026
-- Academic merit, PUCRS 2024/2 and 2025/1
-- Published research on teaching basic computing through gamification
+- 🏅 1st place, 9th PUCRS Software Engineering Hackathon (Fin-X challenge)
+- 🏅 1st place, DiveIn Challenge 2026
+- 🏅 Academic merit, PUCRS 2024/2 and 2025/1
+- 📄 Published research on teaching basic computing through gamification
 
 ## Certifications and languages
 
