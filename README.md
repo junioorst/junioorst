@@ -6,61 +6,71 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juniorstahl/"><img src="https://img.shields.io/badge/LinkedIn-0A98B4?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:juniorstahl@gmail.com"><img src="https://img.shields.io/badge/E--mail-0A98B4?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/juniorstahl/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:juniorstahl@gmail.com">juniorstahl@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://github.com/junioorst?tab=repositories">Repositories</a>
+</p>
+
+<p align="center">
+  <sub><a href="#about">About</a> &nbsp;|&nbsp; <a href="#selected-work">Selected work</a> &nbsp;|&nbsp; <a href="#stack">Stack</a> &nbsp;|&nbsp; <a href="#education">Education</a> &nbsp;|&nbsp; <a href="#recognition">Recognition</a></sub>
 </p>
 
 <br>
 
 ## About
 
-I study Software Engineering at PUCRS and do R&D at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP, working on computer vision pipelines and the backend services around them. Before that, I spent almost three years in forensic analysis of identity documents, reviewing where AI verification systems got it wrong.
+I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. There I work on computer vision pipelines and on the backend services that surround them.
 
-I'm open to Data Engineering, Software Engineering and Data Analytics roles.
+Before that, I spent almost three years doing forensic analysis of identity documents, reviewing the cases where AI verification systems got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
 
-## Now
+I'm now studying Data Engineering and building projects in the area, and I'm open to Data Engineering, Software Engineering and Data Analytics roles.
 
-- R&D intern at the Laboratory of Innovation in Software (LIS)
-- Software Engineering at PUCRS, 5th semester
-- Studying Data Engineering and building projects in the area
+## Selected work
+
+### [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa)
+
+A monthly data pipeline built on public traffic accident records from Porto Alegre, covering 87,000+ accidents and 37,000+ victims.
+
+- An Airflow DAG waits for the city's open data portal to publish new data, then loads it into PostgreSQL
+- dbt rebuilds the models that feed a Metabase dashboard
+- 14 dbt data tests and Pytest unit tests protect data quality
+- Everything runs locally with Docker Compose
+
+`Python` · `Airflow` · `PostgreSQL` · `dbt` · `Metabase` · `Docker`
+
+### [Weather ETL](https://github.com/junioorst/weather-etl)
+
+A modular ETL that pulls weather data from a public API, cleans it with Pandas and stores hourly records in SQLite.
+
+- Code split into separate extract, transform and load modules
+- Focus on clear structure and reusable, testable steps
+
+`Python` · `Pandas` · `SQLite`
+
+### [Pulso](https://github.com/nicolaszk/Pulso)
+
+Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge).
+
+- Re-prioritizes the SUS surgery queue as new clinical data arrives
+- Explains each change in plain language, so the decision stays understandable
+- The regulating physician always has the final say
+
+`Team project` · `Open source`
 
 ---
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,c,docker&theme=dark" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,c,docker,postgres,mysql,mongodb,aws,git,linux&theme=dark" />
 </p>
 
-**Languages** &nbsp; `Python` `Java` `C` `SQL`<br>
-**Backend** &nbsp; `FastAPI` `Spring Boot` `REST APIs`<br>
-**Data** &nbsp; `Airflow` `dbt` `Pandas` `Pytest` `Docker Compose` `Metabase`<br>
-**Cloud** &nbsp; `AWS S3` `Athena` `Lambda`<br>
-**Databases** &nbsp; `PostgreSQL` `MySQL` `Oracle` `MongoDB` `SQLite`<br>
-**Practices** &nbsp; `Git` `Linux` `Agile/Scrum` `Data modeling` `Data warehousing`
-
----
-
-## Selected work
-
-### [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa)
-
-Monthly Airflow pipeline on public traffic accident data from Porto Alegre (87,000+ accidents and 37,000+ victims). It waits for the city's open data portal to publish new data, loads PostgreSQL and rebuilds the dbt models behind a Metabase dashboard, with 14 dbt data tests and Pytest unit tests.
-
-`Python` `PostgreSQL` `dbt` `Airflow` `Docker` `Metabase`
-
-### [Weather ETL](https://github.com/junioorst/weather-etl)
-
-Modular ETL that pulls weather data from an API, cleans it with Pandas and stores hourly records in SQLite, split into extract, transform and load modules.
-
-`Python` `Pandas` `SQLite`
-
-### [Pulso](https://github.com/nicolaszk/Pulso)
-
-1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge). Pulso re-prioritizes the SUS surgery queue as new clinical data arrives and explains each change in plain language. The regulating physician always decides.
-
-`Team project` `Open source`
+**Languages** &nbsp; Python · Java · C · SQL<br>
+**Backend** &nbsp; FastAPI · Spring Boot · REST APIs<br>
+**Data** &nbsp; Airflow · dbt · Pandas · Metabase · Data modeling · Data warehousing<br>
+**Cloud** &nbsp; AWS (S3, Athena, Lambda)<br>
+**Databases** &nbsp; PostgreSQL · MySQL · Oracle · MongoDB · SQLite<br>
+**Practices** &nbsp; Git · Linux · Pytest · Docker Compose · Agile/Scrum
 
 ---
 
