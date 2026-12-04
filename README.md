@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <b>Looking for entry-level roles in Data Engineering and Software Engineering</b>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/juniorstahl/"><img src="https://img.shields.io/badge/LinkedIn-2A8588?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:juniorstahl@gmail.com"><img src="https://img.shields.io/badge/E--mail-2A8588?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://github.com/junioorst?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2A8588?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
@@ -15,11 +19,11 @@
 
 ## About
 
-I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. I work on a computer vision project, building modular, reusable Python components for video processing and analysis, from reading the files to visualizing the results, with OpenCV, NumPy and pandas. Along the way I've worked with 3D geometry and camera calibration, streaming of multiple videos and a plugin architecture that adds new visualizations without touching the core. I also took part in the migration to a new workflow platform and cut a rendering step from about 13 to under 3 minutes.
+I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. I work on a computer vision project, building modular, reusable Python components (OpenCV, NumPy, pandas) that take video from raw files to visualized results. Along the way I've worked with camera calibration, streaming of multiple videos and a plugin architecture, took part in a workflow platform migration and cut a rendering step from about 13 to under 3 minutes.
 
-Before that, I spent almost three years as a forensic document analyst, reviewing identity documents for fraud and the cases where AI verification systems got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
+Before that, I spent nearly four years in the fraud prevention field, working with real person identity verification: first as a forensic document analyst (IDs, passports, liveness and deepfake analysis, reviewing AI-automated decisions), then in sales and as a Client Partner, owning client relationships and contract renewals. It taught me to look at data from the failure side, where inputs break assumptions and edge cases hide, and to translate between clients, business and technical teams.
 
-I'm now studying Data Engineering and building projects in the area, and I'm open to Data Engineering, Software Engineering and Data Analytics roles.
+I'm now studying Data Engineering and building projects in the area.
 
 ## Projects
 
@@ -36,10 +40,7 @@ A monthly data pipeline built on public traffic accident records from Porto Aleg
 
 ### [Weather ETL](https://github.com/junioorst/weather-etl)
 
-A modular ETL that pulls weather data from a public API, cleans it with Pandas and stores hourly records in SQLite.
-
-- Code split into separate extract, transform and load modules
-- Focus on clear structure and reusable, testable steps
+A modular ETL that pulls weather data from a public API, cleans it with Pandas and stores hourly records in SQLite, split into separate extract, transform and load modules.
 
 `Python` · `Pandas` · `SQLite`
 
@@ -51,14 +52,14 @@ Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon 
 - Explains each change in plain language, so the decision stays understandable
 - The regulating physician always has the final say
 
-`Team project` · `Open source`
+`Team project` · `Hackathon winner`
 
 ---
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,c,docker,postgres,mysql,mongodb,aws,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,postgres,docker,aws,git,linux&theme=dark" />
 </p>
 
 **Languages** &nbsp; Python · Java · C · SQL<br>
@@ -66,7 +67,7 @@ Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon 
 **Data** &nbsp; Airflow · dbt · Pandas · NumPy · Metabase · Data modeling · Data warehousing<br>
 **Computer vision** &nbsp; OpenCV<br>
 **Cloud** &nbsp; AWS (S3, Athena, Lambda)<br>
-**Databases** &nbsp; PostgreSQL · MySQL · Oracle · MongoDB · SQLite<br>
+**Databases** &nbsp; PostgreSQL · SQLite · MySQL · Oracle and MongoDB (coursework)<br>
 **Practices** &nbsp; Git · Linux · Pytest · Docker Compose · Code review · Agile/Scrum
 
 ---
