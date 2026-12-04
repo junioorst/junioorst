@@ -19,11 +19,11 @@
 
 ## About
 
-I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. There I work on computer vision pipelines and on the backend services that surround them.
+I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. I work on a computer vision research and development project, building Python solutions for video processing and analysis. I develop modular, reusable components for data pipelines, from reading the files to visualizing the results, using OpenCV, NumPy and pandas. My work has covered 3D geometry and camera calibration, streaming of multiple videos and a plugin architecture that lets new visualizations be added without changing the core of the system. I also took part in migrating the project to a new workflow platform and optimized a rendering step, cutting its runtime from about 13 to under 3 minutes. Day to day, I use Git, code review and automated tests with pytest.
 
-Before that, I spent almost three years doing forensic analysis of identity documents, reviewing the cases where AI verification systems got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
+Before that, I spent almost three years as a forensic document analyst, examining IDs and passports for fraud, investigating deepfake-related patterns through liveness detection and reviewing the cases where AI-automated verification got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
 
-I'm now studying Data Engineering and building projects in the area, and I'm open to Data Engineering, Software Engineering and Data Analytics roles.
+Now I'm moving toward Data Engineering, building pipelines with Airflow, dbt and PostgreSQL in personal projects. I'm open to Data Engineering, Software Engineering and Data Analytics roles.
 
 ## Selected work
 
@@ -67,17 +67,18 @@ Team project that won 1st place at the 9th PUCRS Software Engineering Hackathon 
 
 **Languages** &nbsp; Python · Java · C · SQL<br>
 **Backend** &nbsp; FastAPI · Spring Boot · REST APIs<br>
-**Data** &nbsp; Airflow · dbt · Pandas · Metabase · Data modeling · Data warehousing<br>
+**Data** &nbsp; Airflow · dbt · Pandas · NumPy · Metabase · Data modeling · Data warehousing<br>
+**Computer vision** &nbsp; OpenCV<br>
 **Cloud** &nbsp; AWS (S3, Athena, Lambda)<br>
 **Databases** &nbsp; PostgreSQL · MySQL · Oracle · MongoDB · SQLite<br>
-**Practices** &nbsp; Git · Linux · Pytest · Docker Compose · Agile/Scrum
+**Practices** &nbsp; Git · Linux · Pytest · Docker Compose · Code review · Agile/Scrum
 
 ---
 
 ## Education
 
 **BSc in Software Engineering**, PUCRS &nbsp;·&nbsp; 2024 to 2028 (expected)<br>
-**Technical degree in Information Technology**, IFSUL &nbsp;·&nbsp; 2017 to 2021
+**Technical high school diploma in Computer Science**, IFSUL &nbsp;·&nbsp; 2017 to 2020
 
 ## Recognition
 
