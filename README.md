@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juniorstahl/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:juniorstahl@gmail.com">juniorstahl@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://github.com/junioorst?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/juniorstahl/"><img src="https://img.shields.io/badge/LinkedIn-2A8588?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:juniorstahl@gmail.com"><img src="https://img.shields.io/badge/E--mail-2A8588?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://github.com/junioorst?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2A8588?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 <p align="center">
