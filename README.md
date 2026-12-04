@@ -1,8 +1,8 @@
-<h1 align="center">Hey there, I'm Júnior Stahl</h1>
-
 <p align="center">
-  Software Engineering student, interested in Data Engineering and backend development<br>
-  <sub>Porto Alegre, Brazil</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Júnior Fernando Stahl" src="assets/header-light.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
