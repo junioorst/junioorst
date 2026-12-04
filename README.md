@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Open to internships and entry-level roles in Data Engineering and Software Engineering</b>
+  <b>Open to internships and entry-level roles in Data Engineering and Software Engineering.</b>
 </p>
 
 <p align="center">
