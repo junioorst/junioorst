@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Looking for entry-level roles in Data Engineering and Software Engineering</b>
+  <b>Looking for internship or junior roles in Data Engineering and Software Engineering</b>
 </p>
 
 <p align="center">
@@ -30,6 +30,10 @@ I'm now studying Data Engineering and building projects in the area.
 ### [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa)
 
 A monthly data pipeline built on public traffic accident records from Porto Alegre, covering 87,000+ accidents and 37,000+ victims.
+
+<a href="https://github.com/junioorst/traffic-accidents-poa">
+  <img src="https://github.com/junioorst/traffic-accidents-poa/raw/main/docs/images/dashboard.png" alt="Traffic Accidents POA dashboard" width="100%">
+</a>
 
 - An Airflow DAG waits for the city's open data portal to publish new data, then loads it into PostgreSQL
 - dbt rebuilds the models that feed a Metabase dashboard
