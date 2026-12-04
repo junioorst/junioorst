@@ -1,7 +1,8 @@
 <h1 align="center">Hey there, I'm Júnior Stahl</h1>
 
 <p align="center">
-  <i>Software Engineering student building data pipelines and backend services</i>
+  Software Engineering student, interested in Data Engineering and backend development<br>
+  <sub>Porto Alegre, Brazil</sub>
 </p>
 
 <p align="center">
@@ -9,82 +10,81 @@
   <a href="mailto:juniorstahl@gmail.com"><img src="https://img.shields.io/badge/E--mail-0A98B4?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-```python
-from dataclasses import dataclass, field
+<br>
 
-@dataclass
-class JuniorStahl:
-    studying: str = "Software Engineering @ PUCRS"
-    working: str = "R&D intern @ Laboratory of Innovation in Software (LIS)"
-    location: str = "Porto Alegre, Brazil"
-    languages: list = field(default_factory=lambda: ["Python", "SQL", "Java"])
-    learning: list = field(default_factory=lambda: ["Data Engineering", "AWS"])
-    open_to: list = field(default_factory=lambda: [
-        "Data Engineering", "Software Engineering", "Data Analytics"])
+## About
 
-    def how_i_build(self):
-        return "extract >> transform >> load"
-```
+I study Software Engineering at PUCRS and do R&D at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP, working on computer vision pipelines and the backend services around them. Before that, I spent almost three years in forensic analysis of identity documents, reviewing where AI verification systems got it wrong.
+
+I'm open to Data Engineering, Software Engineering and Data Analytics roles.
+
+## Now
+
+- R&D intern at the Laboratory of Innovation in Software (LIS)
+- Software Engineering at PUCRS, 5th semester
+- Studying Data Engineering and building projects in the area
 
 ---
 
-## 🧭 Path
+## Stack
 
-- **Now:** R&D intern at the Laboratory of Innovation in Software (LIS), a PUCRS and HP partnership, working on computer vision pipelines and backend services
-- **Before:** almost three years in forensic analysis of identity documents, reviewing where AI verification systems got it wrong
-
----
-
-## 🧰 Skills
-
-| I use | I'm learning | Next |
-| --- | --- | --- |
-| Python, SQL, Java | AWS (S3, Athena, Lambda) | Spark |
-| PostgreSQL, MySQL, SQLite | Data modeling | Terraform |
-| Airflow, dbt, Pandas | Cloud architecture | Streaming |
-| FastAPI, Docker, Pytest | | |
-
-<div align="center">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,c,docker&theme=dark" /><br>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,aws,git,linux&theme=dark" />
-</div>
+</p>
+
+**Languages** &nbsp; `Python` `Java` `C` `SQL`<br>
+**Backend** &nbsp; `FastAPI` `Spring Boot` `REST APIs`<br>
+**Data** &nbsp; `Airflow` `dbt` `Pandas` `Pytest` `Docker Compose` `Metabase`<br>
+**Cloud** &nbsp; `AWS S3` `Athena` `Lambda`<br>
+**Databases** &nbsp; `PostgreSQL` `MySQL` `Oracle` `MongoDB` `SQLite`<br>
+**Practices** &nbsp; `Git` `Linux` `Agile/Scrum` `Data modeling` `Data warehousing`
 
 ---
 
-## 📂 Projects
+## Selected work
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa) | Monthly Airflow pipeline on 87,000+ accidents and 37,000+ victims, with 14 dbt data tests and a Metabase dashboard | `Python` `PostgreSQL` `dbt` `Airflow` `Docker` |
-| [Weather ETL](https://github.com/junioorst/weather-etl) | Modular ETL that pulls weather data from an API, cleans it with Pandas and stores it in SQLite | `Python` `Pandas` `SQLite` |
-| [Pulso](https://github.com/nicolaszk/Pulso) | 🥇 1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge). Re-prioritizes the SUS surgery queue as new clinical data arrives, with plain language explanations | Team project, open source |
+### [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa)
 
----
+Monthly Airflow pipeline on public traffic accident data from Porto Alegre (87,000+ accidents and 37,000+ victims). It waits for the city's open data portal to publish new data, loads PostgreSQL and rebuilds the dbt models behind a Metabase dashboard, with 14 dbt data tests and Pytest unit tests.
 
-## 🎓 Education
+`Python` `PostgreSQL` `dbt` `Airflow` `Docker` `Metabase`
 
-- BSc in Software Engineering, PUCRS (2024 to 2028, expected)
-- Technical degree in Information Technology, IFSUL (2017 to 2021)
+### [Weather ETL](https://github.com/junioorst/weather-etl)
 
----
+Modular ETL that pulls weather data from an API, cleans it with Pandas and stores hourly records in SQLite, split into extract, transform and load modules.
 
-## 🏅 Recognition
+`Python` `Pandas` `SQLite`
 
-- 🥇 1st place, 9th PUCRS Software Engineering Hackathon (Fin-X challenge)
-- 🥇 1st place, DiveIn Challenge 2026
-- 🎖️ Academic merit, PUCRS 2024/2 and 2025/1
-- 📄 Published research on teaching basic computing through gamification
+### [Pulso](https://github.com/nicolaszk/Pulso)
+
+1st place at the 9th PUCRS Software Engineering Hackathon (Fin-X challenge). Pulso re-prioritizes the SUS surgery queue as new clinical data arrives and explains each change in plain language. The regulating physician always decides.
+
+`Team project` `Open source`
 
 ---
 
-## 📜 Certifications and languages
+## Education
 
-- Associate Data Engineer in SQL and Database Design (DataCamp)
-- EF SET C2 and Goethe-Zertifikat A1
-- 🗣️ Portuguese (native), English (fluent), French (basic), German (basic)
+**BSc in Software Engineering**, PUCRS &nbsp;·&nbsp; 2024 to 2028 (expected)<br>
+**Technical degree in Information Technology**, IFSUL &nbsp;·&nbsp; 2017 to 2021
+
+## Recognition
+
+🥇 &nbsp;1st place, 9th PUCRS Software Engineering Hackathon (Fin-X challenge)<br>
+🥇 &nbsp;1st place, DiveIn Challenge 2026<br>
+🎖️ &nbsp;Academic merit, PUCRS 2024/2 and 2025/1<br>
+📄 &nbsp;Published research on teaching basic computing through gamification
+
+## Certifications and languages
+
+Associate Data Engineer in SQL and Database Design (DataCamp) &nbsp;·&nbsp; EF SET C2 &nbsp;·&nbsp; Goethe-Zertifikat A1<br>
+Portuguese (native) &nbsp;·&nbsp; English (fluent) &nbsp;·&nbsp; French (basic) &nbsp;·&nbsp; German (basic)
+
+<br>
 
 <details>
-<summary>🔎 Fun fact</summary>
+<summary>Fun fact</summary>
 
 I spent almost three years analysing images of passports and driver's licenses, and I still can't look at an ID without hunting for something off.
 
