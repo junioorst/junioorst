@@ -12,20 +12,20 @@
 </p>
 
 <p align="center">
-  <sub><a href="#about">About</a> &nbsp;|&nbsp; <a href="#selected-work">Selected work</a> &nbsp;|&nbsp; <a href="#stack">Stack</a> &nbsp;|&nbsp; <a href="#education">Education</a> &nbsp;|&nbsp; <a href="#recognition">Recognition</a></sub>
+  <sub><a href="#about">About</a> &nbsp;|&nbsp; <a href="#projects">Projects</a> &nbsp;|&nbsp; <a href="#stack">Stack</a> &nbsp;|&nbsp; <a href="#education">Education</a> &nbsp;|&nbsp; <a href="#recognition">Recognition</a></sub>
 </p>
 
 <br>
 
 ## About
 
-I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. I work on a computer vision research and development project, building Python solutions for video processing and analysis. I develop modular, reusable components for data pipelines, from reading the files to visualizing the results, using OpenCV, NumPy and pandas. My work has covered 3D geometry and camera calibration, streaming of multiple videos and a plugin architecture that lets new visualizations be added without changing the core of the system. I also took part in migrating the project to a new workflow platform and optimized a rendering step, cutting its runtime from about 13 to under 3 minutes. Day to day, I use Git, code review and automated tests with pytest.
+I'm a Software Engineering student at PUCRS and an R&D intern at the Laboratory of Innovation in Software (LIS), a partnership between PUCRS and HP. I work on a computer vision project, building modular, reusable Python components for video processing and analysis, from reading the files to visualizing the results, with OpenCV, NumPy and pandas. Along the way I've worked with 3D geometry and camera calibration, streaming of multiple videos and a plugin architecture that adds new visualizations without touching the core. I also took part in the migration to a new workflow platform and cut a rendering step from about 13 to under 3 minutes.
 
-Before that, I spent almost three years as a forensic document analyst, examining IDs and passports for fraud, investigating deepfake-related patterns through liveness detection and reviewing the cases where AI-automated verification got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
+Before that, I spent almost three years as a forensic document analyst, reviewing identity documents for fraud and the cases where AI verification systems got it wrong. That work taught me to look at data from the failure side: where inputs break assumptions, where edge cases hide and why validation matters as much as the model.
 
-Now I'm moving toward Data Engineering, building pipelines with Airflow, dbt and PostgreSQL in personal projects. I'm open to Data Engineering, Software Engineering and Data Analytics roles.
+I'm now studying Data Engineering and building projects in the area, and I'm open to Data Engineering, Software Engineering and Data Analytics roles.
 
-## Selected work
+## Projects
 
 ### [Traffic Accidents POA](https://github.com/junioorst/traffic-accidents-poa)
 
