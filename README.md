@@ -33,8 +33,7 @@ A monthly data pipeline built on public traffic accident records from Porto Aleg
 
 <p align="center">
   <a href="https://github.com/junioorst/traffic-accidents-poa">
-    <img src="https://github.com/junioorst/traffic-accidents-poa/raw/main/docs/images/architecture.png" alt="Pipeline architecture" width="48%">
-    <img src="https://github.com/junioorst/traffic-accidents-poa/raw/main/docs/images/dashboard.png" alt="Dashboard" width="48%">
+    <img src="https://github.com/junioorst/traffic-accidents-poa/raw/main/docs/images/architecture.png" alt="Pipeline architecture" width="75%">
   </a>
 </p>
 
