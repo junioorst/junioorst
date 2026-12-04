@@ -11,10 +11,6 @@
   <a href="https://github.com/junioorst?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2A8588?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
-<p align="center">
-  <sub><a href="#about">About</a> &nbsp;|&nbsp; <a href="#projects">Projects</a> &nbsp;|&nbsp; <a href="#stack">Stack</a> &nbsp;|&nbsp; <a href="#education">Education</a> &nbsp;|&nbsp; <a href="#recognition">Recognition</a></sub>
-</p>
-
 <br>
 
 ## About
